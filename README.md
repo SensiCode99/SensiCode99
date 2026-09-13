@@ -46,7 +46,7 @@ My background in operations and workflow management gives me a strong foundation
 
 ### 📌 Highlighted Work
 
-- **rc_washhands** — Immersive hand‑washing interaction with InteractSound support  
+- **prop_studio** — Developer tool for constituent prop images.  
 - **rc_devcoords** — Developer tool for real‑time coordinate and heading tracking  
 - More projects available in pinned repositories
 
