@@ -1,0 +1,101 @@
+# Richard Ceglarski
+
+**Lua Developer • Server Resource Engineer • Systems & Automation Enthusiast**
+
+I build clean, reliable Lua scripts and server-side resources with a focus on performance, stability, and user experience.  
+My background in operations and workflow management gives me a strong foundation in problem‑solving, structure, and efficiency — all of which I bring directly into my development work. Alongside server work, I design, build, and ship my own projects end to end: a custom-coded e-commerce store, a self-hosted Python Discord bot, and thirteen free browser games and counting.
+
+<p align="center">
+    <a href="https://github.com/SensiCode99">
+        <img alt="GitHub Followers" src="https://img.shields.io/github/followers/SensiCode99?style=social">
+    </a>
+</p>
+
+---
+
+### 🎮 Games — Play Them Live
+
+**[games.sensicode99.com](https://games.sensicode99.com)** — thirteen free browser games, no downloads, all open source. Full showcase at **[sensicode99.com](https://sensicode99.com)**. Every game is fully playable on mobile with touch controls.
+
+**🏆 Live leaderboards** — Top 10 for every game, counted from real plays: **[games.sensicode99.com/leaderboards.html](https://games.sensicode99.com/leaderboards.html)** and **[sensicode99.com/leaderboards](https://sensicode99.com/leaderboards)**. And one name follows you everywhere: set a top score in any game, save your name once, and it sticks across all 13 boards — member number included.
+
+**The Hospitality Series** — seven mini-games built from real service-industry craft:
+
+- **[Last Call](https://games.sensicode99.com/last-call/)** — bartending: read the order, build the drink ingredient by ingredient from real recipes, land the flair bonus. [Source](https://github.com/SensiCode99/last-call)
+- **[Flair!](https://games.sensicode99.com/flair/)** — working flair: catch flying bottles on a tray, flip them in the timing window, chain style points. Now with sound — a warm generative groove and real bottle SFX, all synthesized live in the browser. [Source](https://github.com/SensiCode99/flair)
+- **[South Jersey Flair](https://games.sensicode99.com/south-jersey-flair/)** — flair memory: watch the bartender's routine, then repeat it move for move — longer every round, three drops ends the show. [Source](https://github.com/SensiCode99/south-jersey-flair)
+- **[The Well](https://games.sensicode99.com/the-well/)** — a busy service well: server tickets fire in, drinks go out, three dead tickets and you're 86'd. [Source](https://github.com/SensiCode99/the-well)
+- **[Velvet](https://games.sensicode99.com/velvet/)** — fine-dining precision bartending: measured pours, perfect dilution, delicate garnishes, scored out of 100 by critics. [Source](https://github.com/SensiCode99/velvet)
+- **[On The Floor](https://games.sensicode99.com/on-the-floor/)** — waitering: dishes off the pass to the right tables, one at a time, bus between seatings. [Source](https://github.com/SensiCode99/on-the-floor)
+- **[FonlyTable](https://games.sensicode99.com/fonlytable/)** — the host stand: run a reservation book, seat the right party at the right table, work the phone bookings. [Source](https://github.com/SensiCode99/fonlytable)
+
+**And the rest of the slate:**
+
+- **[Skating in Wildwood](https://games.sensicode99.com/skating-in-wildwood/)** — a boardwalk lane-dodger: dodge the tourists, grab the fries, watch the tram car. [Source](https://github.com/SensiCode99/skating-in-wildwood)
+- **[Boardwalk Shred](https://games.sensicode99.com/boardwalk-shred/)** — free-movement skateboarding on the boards: carve in any direction, dodge the crowd, and hunt the rare golden all-day wristband. [Source](https://github.com/SensiCode99/boardwalk-shred)
+- **[Surfing at 110th Street](https://games.sensicode99.com/surfing-110th-street/)** — wave balance at Nun's Beach, Stone Harbor: your buddy Pete talks you through your first paddle-out, then it's stay in the pocket, throw tricks, mind the jellyfish. [Source](https://github.com/SensiCode99/surfing-110th-street)
+- **[Mount Fund Defense](https://games.sensicode99.com/mount-fund-defense/)** — a tower defense with a twist: every tower is bought out of one shared gold fund. Defend the pile, reach 100g, buy the mount. [Source](https://github.com/SensiCode99/mount-fund-defense)
+- **[Corpse Run](https://games.sensicode99.com/corpse-run/)** — an endless runner: sprint back to your corpse as a ghost, over raptors and vipers, gold along the way. [Source](https://github.com/SensiCode99/corpse-run)
+- **[Pet Park Panic](https://games.sensicode99.com/pet-park-panic/)** — an arcade treat-catcher starring real pets from my community Discord. Catch the treats, dodge the onions. The roster is data-driven — new pets get added as the community shares them. [Source](https://github.com/SensiCode99/pet-park-panic)
+
+---
+
+### 🔧 Technical Skills
+
+| Category | Skills | Focus |
+| :--- | :--- | :--- |
+| **Development** | `Lua` • `Python` • `JavaScript` • `HTML` • `CSS` • `Git` | Server-side logic, resource optimization, coordinate/vector systems, UI integration (NUI) |
+| **Projects** | FiveM resources • Discord bots (discord.py) • Browser games • E-commerce | Building and shipping complete, working software end to end |
+| **Tools** | VS Code • GitHub • FiveM/NUI | Debugging, resource structure, performance tuning |
+
+---
+
+### 🧠 Core Strengths
+
+- **Problem-Solving:** Strong analytical mindset; able to break down systems and resolve conflicts quickly.  
+- **System Structure:** Experience organizing complex resource folders, dependencies, and workflows.  
+- **Communication:** Clear, direct communicator; effective collaborator in technical and non‑technical environments.  
+- **Technical Analysis:** Skilled at identifying inefficiencies and improving performance through structured logic.
+
+---
+
+### 🚀 Current Focus
+
+| Area | Details |
+| :--- | :--- |
+| 🔭 **Building** | More efficient Lua resources, improved server-side logic, and the Hospitality Series of service-industry mini-games |
+| 🌱 **Learning** | MySQL for persistent data + deeper JavaScript for NUI interfaces |
+| 🛠️ **Improving** | Resource structure, debugging workflows, and optimization techniques |
+| 💬 **Ask me about** | Lua logic, resource conflicts, file structure, or server optimization |
+
+---
+
+### 📌 Highlighted Work
+
+- **SensiReacts** — Self-hosted Discord reaction bot in Python (discord.py): rule-based reactions per author and channel, rate-limit-safe history backfill, watchdog auto-restart. Runs on my own machine — no third-party bot host.
+- **E-commerce store** — A live online store I designed and coded myself: custom code, self-sourced catalog, no template and no site builder.
+- **[prop_studio](https://github.com/SensiCode99/prop_studio)** — FiveM developer tool for positioning props precisely when composing images and scenes.
+- **[rc_devcoords](https://github.com/SensiCode99/rc_devcoords)** — FiveM developer tool for real‑time coordinate and heading tracking.
+- **Back2The90s (FiveM server)** — Ongoing contributor to a live roleplay server's codebase: Lua resources, bug triage, and issue resolution in a shared team repository.
+
+---
+
+### 📫 Contact
+
+| Platform | Link |
+| :---: | :---: |
+| **Email** | [sensicode99@gmail.com](mailto:sensicode99@gmail.com) |
+| **GitHub** | [github.com/SensiCode99](https://github.com/SensiCode99) |
+| **Portfolio** | [sensicode99.com](https://sensicode99.com) |
+| **Games** | [games.sensicode99.com](https://games.sensicode99.com) |
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+    <img src="https://github-readme-stats.vercel.app/api?username=SensiCode99&show_icons=true&theme=buefy&hide_border=true" alt="Richard's GitHub Stats" />
+    <img src="https://streak-stats.demolab.com?user=SensiCode99&theme=buefy&hide_border=true" alt="Richard's GitHub Streak" />
+    <br/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SensiCode99&layout=compact&langs_count=6&theme=buefy&hide_border=true" alt="Richard's Top Languages" />
+</div>
