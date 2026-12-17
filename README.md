@@ -3,7 +3,7 @@
 **Lua Developer • Server Resource Engineer • Systems & Automation Enthusiast**
 
 I build clean, reliable Lua scripts and server-side resources with a focus on performance, stability, and user experience.  
-My background in operations and workflow management gives me a strong foundation in problem‑solving, structure, and efficiency — all of which I bring directly into my development work. Alongside server work, I design, build, and ship my own projects end to end: a custom-coded e-commerce store, a self-hosted Python Discord bot, and fifteen free browser games and counting.
+My background in operations and workflow management gives me a strong foundation in problem‑solving, structure, and efficiency — all of which I bring directly into my development work. Alongside server work, I design, build, and ship my own projects end to end: a custom-coded e-commerce store, a self-hosted Python Discord bot, and twenty-three free browser games and counting.
 
 <p align="center">
     <a href="https://github.com/SensiCode99">
@@ -15,9 +15,9 @@ My background in operations and workflow management gives me a strong foundation
 
 ### 🎮 Games — Play Them Live
 
-**[games.sensicode99.com](https://games.sensicode99.com)** — fifteen free browser games, no downloads, all open source. Full showcase at **[sensicode99.com](https://sensicode99.com)**. Every game is fully playable on mobile with touch controls.
+**[games.sensicode99.com](https://games.sensicode99.com)** — twenty-three free browser games, no downloads, all open source. Full showcase at **[sensicode99.com](https://sensicode99.com)**. Every game is fully playable on mobile with touch controls.
 
-**🏆 Live leaderboards** — Top 10 for every game, counted from real plays: **[games.sensicode99.com/leaderboards.html](https://games.sensicode99.com/leaderboards.html)** and **[sensicode99.com/leaderboards](https://sensicode99.com/leaderboards)**. And one name follows you everywhere: set a top score in any game, save your name once, and it sticks across all 15 boards — member number included.
+**🏆 Live leaderboards** — Top 10 for every game, counted from real plays: **[games.sensicode99.com/leaderboards.html](https://games.sensicode99.com/leaderboards.html)** and **[sensicode99.com/leaderboards](https://sensicode99.com/leaderboards)**. And one name follows you everywhere: set a top score in any game, save your name once, and it sticks across all 23 boards — member number included.
 
 **The Hospitality Series** — eight mini-games built from real service-industry craft:
 
@@ -39,6 +39,22 @@ My background in operations and workflow management gives me a strong foundation
 - **[Mount Fund Defense](https://games.sensicode99.com/mount-fund-defense/)** — a tower defense with a twist: every tower is bought out of one shared gold fund. Defend the pile, reach 100g, buy the mount. [Source](https://github.com/SensiCode99/mount-fund-defense)
 - **[Corpse Run](https://games.sensicode99.com/corpse-run/)** — an endless runner: sprint back to your corpse as a ghost, over raptors and vipers, gold along the way. [Source](https://github.com/SensiCode99/corpse-run)
 - **[Pet Park Panic](https://games.sensicode99.com/pet-park-panic/)** — an arcade treat-catcher starring real pets from my community Discord. Catch the treats, dodge the onions. The roster is data-driven — new pets get added as the community shares them. [Source](https://github.com/SensiCode99/pet-park-panic)
+
+---
+
+### 🎧 Featured — SensiDose
+
+**[SensiDose](https://games.sensicode99.com/music/)** — my music room on the games site. Not a playlist embed: a place you walk into.
+
+- **Pick your mood** — mellow, energetic, upbeat, downbeat.
+- **Choose your drug** — 🌿 Weed (chill · groovin · thug-life), 💊 Ecstasy (dance · floored · rolling-balls), 🍄 Shrooms (matrix · shaman · space), 👅 LSD (calm · trippy · rockstar).
+- **The room becomes the trip** — every room generates its own living visuals behind the music, a dosage slider (microdose → full send) sets how hard they run, and each session is sequenced come-up → peak → comedown.
+- **Listening parties** — start a party, send the link, and your friends drop into the same session: play and pause stay in sync for everyone, and every guest shows up as a tiny character wandering the bottom of the visuals with their name floating over their head.
+- **There's a hidden gem in it** — one room that isn't labeled and isn't on the menu. The people who find it, know.
+
+The library isn't scraped or algorithmic — it's mine: years of links I curated by hand in my own Discord, poured into a listening archive I've been building on YouTube since I was a kid. Every track on the site lives in one editable config file, so the collection stays exactly as curated as the day I filed it.
+
+**[▶ Enter SensiDose](https://games.sensicode99.com/music/)**
 
 ---
 
