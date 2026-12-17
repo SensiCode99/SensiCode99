@@ -45,6 +45,8 @@ My background in operations and workflow management gives me a strong foundation
 - **[Sea Serpent](https://games.sensicode99.com/sea-serpent/)** — the classic Nokia snake rebuilt for the boardwalk: a glowing serpent under the pier lights, combo streaks, golden fireflies, and three arenas to unlock. The high score is the whole game. [Source](https://github.com/SensiCode99/sea-serpent)
 - **[Survivor Valley](https://games.sensicode99.com/survivor-valley/)** — a battle royale in a rural valley town: you and 23 bot survivors loot shotguns, rifles, pistols and machetes, stay ahead of the shrinking toxic gas, and be the last one standing. [Source](https://github.com/SensiCode99/survivor-valley)
 - **[Surfing Poverty](https://games.sensicode99.com/surfing-poverty/)** — 3D surfing at Poverty Beach, Cape May: no lifeguards out here — just you and Pete, the most positive man alive. Paddle out together, ride the sets he calls, and get barreled. [Source](https://github.com/SensiCode99/surfing-poverty)
+- **[Wetlands](https://games.sensicode99.com/wetlands/)** — a marsh relighting quest: the marsh is going dark and you're the wisp who relights it — gather glowspores, bank them into the five Elder Lanterns, and wake the Bloomheart before the mist closes in. [Source](https://github.com/SensiCode99/wetlands)
+- **[Professional Toilet Racers](https://games.sensicode99.com/professional-toilet-racers/)** — a dead-serious Formula 1 spoof: six substantial professionals racing custom-painted porcelain. Eat to build pressure, vent it for boost, FLUSH for nitro — overfill and you blow out. [Source](https://github.com/SensiCode99/professional-toilet-racers)
 
 ---
 
