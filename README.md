@@ -41,6 +41,8 @@ My background in operations and workflow management gives me a strong foundation
 - **[Pet Park Panic](https://games.sensicode99.com/pet-park-panic/)** — an arcade treat-catcher starring real pets from my community Discord. Catch the treats, dodge the onions. The roster is data-driven — new pets get added as the community shares them. [Source](https://github.com/SensiCode99/pet-park-panic)
 - **[Wooly the Bull](https://games.sensicode99.com/wooly-the-bull/)** — a 25-level kindness platformer: everyone assumes Wooly is mean because he's a bull — he's not. Help every neighbour in Bramble County, hunt 75 Golden Bells, and ring the fair bell by sunset. [Source](https://github.com/SensiCode99/wooly-the-bull)
 - **[Dyno Theft Auto](https://games.sensicode99.com/dyno-theft-auto/)** — open-world dino mayhem: everyone in Dyno City is a dinosaur. Roam on foot or steal a car, chomp your neighbors, rack up CHAOS — and don't let the dino cops bust you. No guns. Only teeth. [Source](https://github.com/SensiCode99/dyno-theft-auto)
+- **[Sea Snake](https://games.sensicode99.com/sea-snake/)** — a live multiplayer reef: pilot a glowing sea snake, eat, grow enormous, and coil-trap your rivals on the descent from the Shallows to the Abyss — bots fill the reef until real players swim in. [Source](https://github.com/SensiCode99/sea-snake)
+- **[Sea Serpent](https://games.sensicode99.com/sea-serpent/)** — the classic Nokia snake rebuilt for the boardwalk: a glowing serpent under the pier lights, combo streaks, golden fireflies, and three arenas to unlock. The high score is the whole game. [Source](https://github.com/SensiCode99/sea-serpent)
 
 ---
 
