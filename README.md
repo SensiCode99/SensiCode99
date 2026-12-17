@@ -39,6 +39,8 @@ My background in operations and workflow management gives me a strong foundation
 - **[Mount Fund Defense](https://games.sensicode99.com/mount-fund-defense/)** — a tower defense with a twist: every tower is bought out of one shared gold fund. Defend the pile, reach 100g, buy the mount. [Source](https://github.com/SensiCode99/mount-fund-defense)
 - **[Corpse Run](https://games.sensicode99.com/corpse-run/)** — an endless runner: sprint back to your corpse as a ghost, over raptors and vipers, gold along the way. [Source](https://github.com/SensiCode99/corpse-run)
 - **[Pet Park Panic](https://games.sensicode99.com/pet-park-panic/)** — an arcade treat-catcher starring real pets from my community Discord. Catch the treats, dodge the onions. The roster is data-driven — new pets get added as the community shares them. [Source](https://github.com/SensiCode99/pet-park-panic)
+- **[Wooly the Bull](https://games.sensicode99.com/wooly-the-bull/)** — a 25-level kindness platformer: everyone assumes Wooly is mean because he's a bull — he's not. Help every neighbour in Bramble County, hunt 75 Golden Bells, and ring the fair bell by sunset. [Source](https://github.com/SensiCode99/wooly-the-bull)
+- **[Dyno Theft Auto](https://games.sensicode99.com/dyno-theft-auto/)** — open-world dino mayhem: everyone in Dyno City is a dinosaur. Roam on foot or steal a car, chomp your neighbors, rack up CHAOS — and don't let the dino cops bust you. No guns. Only teeth. [Source](https://github.com/SensiCode99/dyno-theft-auto)
 
 ---
 
