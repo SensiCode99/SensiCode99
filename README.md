@@ -16,7 +16,7 @@ I'm SensiCode99. On the server side, I write clean, reliable Lua resources for F
 
 **🎧 [SensiDose](https://sensidose.sensicode99.com)** — a mood-room music platform, not a playlist embed: pick a mood, pick a room, and a session sequencer deals you a fresh listening session shaped as an arc — come-up, peak, comedown — with a dosage dial that changes how the room's living visuals run. The library is hand-curated and lives in one editable config file, so the collection stays exactly as curated as the day each track was filed. Behind it, **[SensiDose Live](https://github.com/SensiCode99/sensidose-live)** is a Cloudflare Worker with one Durable Object per party code: start a listening party, send the link, and every guest hears the host's play, pause, and track changes in sync, each guest appearing as a small character in the room. Deployed and verified live. [Source](https://github.com/SensiCode99/sensicode99-games)
 
-**💬 [MUSIC IN THE WHOLE WORLD](https://discord.gg/kvCYD4nV53)** — the Discord curation server behind SensiDose: a server of mood rooms where the library is filed by hand. File the songs that move you; the best become part of the rooms.
+**💬 [SensiDose on Discord](https://discord.gg/kvCYD4nV53)** — the curation server behind the platform: a server of mood rooms where the library is filed by hand. File the songs that move you; the best become part of the rooms.
 
 **🐍 [Sea Snake](https://games.sensicode99.com/sea-snake/)** — a live multiplayer browser game running on its own WebSocket server (Cloudflare): pilot a glowing sea snake in a looping reef arena, eat, grow, and outlast real rivals — bots fill the reef until players swim in. [Source](https://github.com/SensiCode99/sea-snake)
 
