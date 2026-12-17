@@ -43,6 +43,8 @@ My background in operations and workflow management gives me a strong foundation
 - **[Dyno Theft Auto](https://games.sensicode99.com/dyno-theft-auto/)** — open-world dino mayhem: everyone in Dyno City is a dinosaur. Roam on foot or steal a car, chomp your neighbors, rack up CHAOS — and don't let the dino cops bust you. No guns. Only teeth. [Source](https://github.com/SensiCode99/dyno-theft-auto)
 - **[Sea Snake](https://games.sensicode99.com/sea-snake/)** — a live multiplayer reef: pilot a glowing sea snake, eat, grow enormous, and coil-trap your rivals on the descent from the Shallows to the Abyss — bots fill the reef until real players swim in. [Source](https://github.com/SensiCode99/sea-snake)
 - **[Sea Serpent](https://games.sensicode99.com/sea-serpent/)** — the classic Nokia snake rebuilt for the boardwalk: a glowing serpent under the pier lights, combo streaks, golden fireflies, and three arenas to unlock. The high score is the whole game. [Source](https://github.com/SensiCode99/sea-serpent)
+- **[Survivor Valley](https://games.sensicode99.com/survivor-valley/)** — a battle royale in a rural valley town: you and 23 bot survivors loot shotguns, rifles, pistols and machetes, stay ahead of the shrinking toxic gas, and be the last one standing. [Source](https://github.com/SensiCode99/survivor-valley)
+- **[Surfing Poverty](https://games.sensicode99.com/surfing-poverty/)** — 3D surfing at Poverty Beach, Cape May: no lifeguards out here — just you and Pete, the most positive man alive. Paddle out together, ride the sets he calls, and get barreled. [Source](https://github.com/SensiCode99/surfing-poverty)
 
 ---
 
