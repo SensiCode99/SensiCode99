@@ -1,4 +1,4 @@
-# Richard Ceglarski
+# SensiCode99
 
 **Builder — I design, build, and ship complete software end to end: Lua/FiveM server resources and JavaScript web software.**
 
@@ -67,7 +67,6 @@ Wooly the Bull · Survivor Valley · Sea Snake · Sea Serpent · Dyno Theft Auto
 
 | Platform | Link |
 | :---: | :---: |
-| **Email** | [sensicode99@gmail.com](mailto:sensicode99@gmail.com) |
 | **GitHub** | [github.com/SensiCode99](https://github.com/SensiCode99) |
 | **Portfolio** | [sensicode99.com](https://sensicode99.com) |
 | **Games** | [games.sensicode99.com](https://games.sensicode99.com) |
@@ -77,6 +76,6 @@ Wooly the Bull · Survivor Valley · Sea Snake · Sea Serpent · Dyno Theft Auto
 ### 📊 GitHub Stats
 
 <div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=SensiCode99&show_icons=true&theme=buefy&hide_border=true" alt="Richard's GitHub Stats" />
-    <img src="https://streak-stats.demolab.com?user=SensiCode99&theme=buefy&hide_border=true" alt="Richard's GitHub Streak" />
+    <img src="https://github-readme-stats.vercel.app/api?username=SensiCode99&show_icons=true&theme=buefy&hide_border=true" alt="GitHub Stats" />
+    <img src="https://streak-stats.demolab.com?user=SensiCode99&theme=buefy&hide_border=true" alt="GitHub Streak" />
 </div>
