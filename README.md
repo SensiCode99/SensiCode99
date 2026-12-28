@@ -1,81 +1,79 @@
 # SensiCode99
 
-**Builder — I design, build, and ship complete software end to end: Lua/FiveM server resources and JavaScript web software.**
+**Measure twice, cut once!**
 
-I'm SensiCode99. On the server side, I write clean, reliable Lua resources for FiveM — performance, stability, and structure first — and contribute to a live roleplay server's team codebase. On the web side, I build and deploy my own products: a music platform with a real-time party server, a live multiplayer game, and self-hosted Discord bots. My background in operations and workflow management shows up in how I work: break the system down, fix the root cause, verify the fix.
+By day I work in hospitality. By night I stream on Twitch and build software in the open — a small game studio, a music platform, and small tools — teaching myself as I go.
 
-<p align="center">
-    <a href="https://github.com/SensiCode99">
-        <img alt="GitHub Followers" src="https://img.shields.io/github/followers/SensiCode99?style=social">
-    </a>
-</p>
+Everything here is a solo project, built with AI assistance and finished by hand: designed, tested, broken, fixed, and shipped in public. No inflated claims — if something is a v1, the README says so. If a test count is listed anywhere, it is a count of tests that actually ran.
 
 ---
 
-### 🚀 Flagship Work
+## What I'm building
 
-**🎧 [SensiDose](https://sensidose.sensicode99.com)** — a mood-room music platform, not a playlist embed: pick a mood, pick a room, and a session sequencer deals you a fresh listening session shaped as an arc — come-up, peak, comedown — with a dosage dial that changes how the room's living visuals run. The library is hand-curated and lives in one editable config file, so the collection stays exactly as curated as the day each track was filed. Behind it, **[SensiDose Live](https://github.com/SensiCode99/sensidose-live)** is a Cloudflare Worker with one Durable Object per party code: start a listening party, send the link, and every guest hears the host's play, pause, and track changes in sync, each guest appearing as a small character in the room. Deployed and verified live. [Source](https://github.com/SensiCode99/sensicode99-games)
+### 🎧 [SensiDose](https://sensidose.sensicode99.com)
 
-**💬 [SensiDose on Discord](https://discord.gg/kvCYD4nV53)** — the curation server behind the platform: a server of mood rooms where the library is filed by hand. File the songs that move you; the best become part of the rooms.
+An anonymous mood-room music platform — the opposite of a playlist embed. Pick a mood, pick a room, and listen through a hand-curated library of 2,200+ tracks filed by hand in the [SensiDose Discord](https://discord.gg/kvCYD4nV53). It has a video channel (VideoDose), a mini-player that follows you across my sites, and a Jam Layer that lets you play along with whatever song is on — a harmonized keyboard, mouse instruments, and MIDI support on the roadmap.
 
-**🐍 [Sea Snake](https://games.sensicode99.com/sea-snake/)** — a live multiplayer browser game running on its own WebSocket server (Cloudflare): pilot a glowing sea snake in a looping reef arena, eat, grow, and outlast real rivals — bots fill the reef until players swim in. [Source](https://github.com/SensiCode99/sea-snake)
+- Live: [sensidose.sensicode99.com](https://sensidose.sensicode99.com)
+- Source: [SensiCode99/sensidose](https://github.com/SensiCode99/sensidose)
+- Party server (real-time listening parties on Cloudflare Workers): [SensiCode99/sensidose-live](https://github.com/SensiCode99/sensidose-live)
+- Curation bot (watches the Discord rooms, verifies links, queues new songs for review): [SensiCode99/sensidose-sync](https://github.com/SensiCode99/sensidose-sync)
 
-**🎯 [Survivor Valley](https://games.sensicode99.com/survivor-valley/)** — a top-down battle royale: you and 23 bot survivors loot a rural valley town and stay ahead of the shrinking toxic gas. It's built like production software, not a demo: an automated harness runs 88 checks (spawn identity, every weapon's pickup and aim, full matches, a six-stage gas marathon), and real playtest reports drive a disciplined issue → fix → test → verify loop. [Source](https://github.com/SensiCode99/survivor-valley)
+### 🎮 [The game hub](https://games.sensicode99.com)
 
-**🤖 The bots** — **[SensiReacts](https://github.com/SensiCode99)**: a self-hosted Python (discord.py) Discord bot — rule-based reactions per author and channel, rate-limit-safe history backfill, watchdog auto-restart, running on my own machine with no third-party bot host. **[SensiDose Sync](https://github.com/SensiCode99/sensidose-sync)**: a Node/Discord bot that watches my curation rooms, verifies YouTube links, enforces a blocklist, and queues new songs for the SensiDose library — 34 automated tests, review-queue publishing, nothing goes live unreviewed.
+**33 free browser games** — no downloads, no accounts, all open source, all playable on a phone with touch controls. One shared leaderboard system across the hub.
 
-**🎩 Back2The90s (FiveM)** — ongoing contributor to a live roleplay server's shared team repository: Lua resources, bug triage, and issue resolution, working branch-first with pull requests. My own FiveM developer tools: **[prop_studio](https://github.com/SensiCode99/prop_studio)** (precise prop positioning for composing scenes) and **[rc_devcoords](https://github.com/SensiCode99/rc_devcoords)** (real-time coordinate and heading tracking).
+- Play: [games.sensicode99.com](https://games.sensicode99.com)
+- Source: [SensiCode99/sensicode99-games](https://github.com/SensiCode99/sensicode99-games)
+- Studio site: [sensicode99.com](https://sensicode99.com)
+
+A few favorites:
+
+- **[GenePool](https://github.com/SensiCode99/genepool)** — a living tide-pool that evolves itself: creatures with tiny neural-network brains and genome-drawn bodies eat, reproduce, and mutate. Public from day one and developed live, in the open.
+- **[Wooly the Bull](https://github.com/SensiCode99/wooly-the-bull)** — a 25-level original 2D platformer. The biggest game in the catalog.
+- **[Dyno Theft Auto](https://github.com/SensiCode99/dyno-theft-auto)** — everyone in Dyno City is a dinosaur. Roam the city on foot or steal a car, chomp your neighbors, rack up CHAOS, and don't let the dino cops bust you. No guns. Only teeth.
+- **[Survivor Valley](https://github.com/SensiCode99/survivor-valley)** — a top-down battle royale against 23 bot survivors, with an automated test harness and a playtest-driven fix loop.
+
+### 🖱️ [SensiLaunch](https://github.com/SensiCode99/sensilaunch) — a free Windows tool
+
+One tray icon that pops up a grid of every app pinned to your taskbar, so the taskbar itself only has to show what's running. A single AutoHotkey v2 script — no installer, no build step.
+
+- Download: the latest release on [SensiCode99/sensilaunch](https://github.com/SensiCode99/sensilaunch/releases)
+- Honest label: v1, Windows only, needs [AutoHotkey v2](https://www.autohotkey.com) installed. It's a small script, not a polished product — issues and suggestions welcome.
+
+### 🔒 In private development
+
+**Mise** — a back-office and inventory system for high-volume bars: every change logged, every bottle counted. Private repo while it's in development. The design rule is simple: software should propose, and a human confirms.
 
 ---
 
-### 🎮 The Game Slate
+## How this works
 
-**23 free browser games — all live at [games.sensicode99.com](https://games.sensicode99.com), all open source, all fully playable on mobile with touch controls.** Full showcase at [sensicode99.com](https://sensicode99.com).
+I'm self-taught and learning in public. These projects are built **with AI assistance** — that's stated plainly because it's true, and because the interesting question isn't whether a tool helped, it's whether the thing works, is tested honestly, and keeps getting better. The workflow on everything here:
 
-Wooly the Bull · Survivor Valley · Sea Snake · Sea Serpent · Dyno Theft Auto · Surfing Poverty · Surfing at 110th Street · Skating in Wildwood · Boardwalk Shred · Eric Sky Diving · Mount Fund Defense · Corpse Run · Pet Park Panic · Wetlands · Professional Toilet Racers — plus the **Hospitality Series**, eight mini-games built from real service-industry craft: Last Call · Flair! · South Jersey Flair · The Well · Velvet · On The Floor · Windrift Deck · The Dunes.
+- Branch first, pull request to merge — never straight to main
+- Small, atomic commits with semantic messages, so any change can be reverted on its own
+- Tests that actually run, and results reported as they came out
+- Issues filed before fixes, so the reasoning is on the record
 
-**🏆 One identity, every board** — live Top 10 leaderboards for every game, counted from real plays, and a name saved once follows you across all 23 boards: [games.sensicode99.com/leaderboards.html](https://games.sensicode99.com/leaderboards.html).
+I also write Lua for FiveM — my own dev tools ([prop_studio](https://github.com/SensiCode99/prop_studio), [rc_devcoords](https://github.com/SensiCode99/rc_devcoords)) and contributions to a live roleplay server's team codebase.
 
----
+## The toolbox
 
-### 🔧 Technical Skills
+Deliberately boring, on purpose: most projects are vanilla JavaScript in single files with no build step, so anyone can open one and read it.
 
-| Category | Skills | Focus |
-| :--- | :--- | :--- |
-| **Development** | `Lua` • `JavaScript` • `Node.js` • `Python` • `HTML` • `CSS` • `Git` | Server-side logic, resource optimization, real-time systems, UI integration (NUI) |
-| **Infrastructure** | Cloudflare Workers • Durable Objects • WebSockets | Deployed real-time servers for parties and multiplayer games |
-| **Projects** | FiveM resources • Discord bots (discord.py / discord.js) • Browser games | Building and shipping complete, working software end to end |
-| **Tools** | VS Code • GitHub | Debugging, resource structure, performance tuning, branch + PR workflow |
+`JavaScript` · `HTML/CSS` · `Node.js` · `Python` · `Lua` · `AutoHotkey` · Cloudflare Workers & Pages · Git & GitHub
 
-### 🧠 Core Strengths
+Plus a shelf of small single-purpose web tools in the repos below — UUID generator, base64 and text tools, a JSON formatter, a WCAG contrast checker, a password generator — each one a page, each one free.
 
-- **Problem-Solving:** Breaks systems down to the root cause — then verifies the fix instead of assuming it.
-- **System Structure:** Organizes complex resource folders, dependencies, and workflows so they stay maintainable.
-- **Communication:** Clear, direct communicator; effective collaborator in technical and non-technical environments.
+## Play, listen, follow
 
-### 🚀 Current Focus
-
-| Area | Details |
+| | |
 | :--- | :--- |
-| 🔭 **Building** | SensiDose (the platform and its party server) and Survivor Valley polish |
-| 🌱 **Learning** | MySQL for persistent data + deeper JavaScript for NUI interfaces |
-| 💬 **Ask me about** | Lua logic, resource conflicts, file structure, server optimization, or real-time web systems |
+| 🎮 Games | [games.sensicode99.com](https://games.sensicode99.com) |
+| 🎧 SensiDose | [sensidose.sensicode99.com](https://sensidose.sensicode99.com) |
+| 🌐 Studio | [sensicode99.com](https://sensicode99.com) |
+| 📺 Streams | [twitch.tv/Sensimillhai](https://www.twitch.tv/sensimillhai) |
+| 💬 SensiDose Discord | [discord.gg/kvCYD4nV53](https://discord.gg/kvCYD4nV53) |
 
----
-
-### 📫 Contact
-
-| Platform | Link |
-| :---: | :---: |
-| **GitHub** | [github.com/SensiCode99](https://github.com/SensiCode99) |
-| **Portfolio** | [sensicode99.com](https://sensicode99.com) |
-| **Games** | [games.sensicode99.com](https://games.sensicode99.com) |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=SensiCode99&show_icons=true&theme=buefy&hide_border=true" alt="GitHub Stats" />
-    <img src="https://streak-stats.demolab.com?user=SensiCode99&theme=buefy&hide_border=true" alt="GitHub Streak" />
-</div>
+Most repos here are MIT licensed. If a game made you smile or a tool saved you a minute, a star or a follow is the whole business model right now — and it's appreciated.
